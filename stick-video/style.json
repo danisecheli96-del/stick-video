@@ -1,0 +1,13 @@
+{
+  "format": "vertical",
+  "seconds": 30,
+  "captions": true,
+  "colors": {"bg": "#fdf6e3", "ink": "#1d1d1f", "accent": "#e4572e", "card": "#ffffff"},
+  "music": {"src": "music.mp3", "volume": 0.12},
+  "hosts": [
+    {"id": "sam", "name": "Sam", "voice": "am_michael", "rate": "+0%",
+     "look": {"color": "#1d1d1f", "hat": "none", "glasses": false, "prop": "none"}},
+    {"id": "pip", "name": "Pip", "voice": "af_heart", "rate": "+6%",
+     "look": {"color": "#1d1d1f", "hat": "cap", "hatColor": "#2b7de9", "glasses": false, "prop": "none"}}
+  ]
+}
