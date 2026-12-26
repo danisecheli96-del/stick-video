@@ -1,0 +1,1 @@
+{"fps":30,"width":1080,"height":1920,"total":90,"colors":{"bg":"#fdf6e3","ink":"#1d1d1f","accent":"#e4572e","card":"#ffffff"},"hosts":[{"id":"sam","name":"Sam","look":{"color":"#1d1d1f"}}],"lines":[{"i":1,"host":"sam","text":"Hi!","audio":"","from":0,"dur":90,"words":[]}],"pops":[{"at":10,"end":90,"text":"Run build.py first","kind":"card"}],"music":null,"captions":false}
