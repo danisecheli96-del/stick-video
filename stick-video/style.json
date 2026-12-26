@@ -7,7 +7,7 @@
   "hosts": [
     {"id": "sam", "name": "Sam", "voice": "am_michael", "rate": "+0%",
      "look": {"color": "#1d1d1f", "hat": "none", "glasses": false, "prop": "none"}},
-    {"id": "pip", "name": "Pip", "voice": "af_heart", "rate": "+6%",
+    {"id": "pip", "name": "Pip", "voice": "am_puck", "rate": "+6%",
      "look": {"color": "#1d1d1f", "hat": "cap", "hatColor": "#2b7de9", "glasses": false, "prop": "none"}}
   ]
 }
